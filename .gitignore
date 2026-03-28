@@ -1,0 +1,4 @@
+models/
+results/tmp_run.log
+__pycache__/
+*.pyc
